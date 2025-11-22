@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sheger Gebeta - Request/contact</title>
+  </head>
+  <body>
+
+    <header>
+      <h1>Request Review</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="videos.html">Videos</a> |
+      <a href="contact.html">Request/contact</a>
+    </nav>
+
+    <section>
+      <h2>Submit Your Request</h2>
+      <form>
+        <p>Name:</p>
+        <input type="text" name="name">
+
+        <p>Email:</p>
+        <input type="text" name="email">
+
+        <p>Restaurant Name:</p>
+        <input type="text" name="restaurant">
+
+        <p>Location:</p>
+        <input type="text" name="location">
+
+        <p>Why should we review this place?</p>
+        <textarea name="reason" rows="3" cols="40"></textarea>
+
+        <p>Choose your preferred cuisine based on our featured reviews:</p>
+        <ul>
+          <li><strong>Saffron</strong> – Best Asian cuisine in Addis Ababa</li>
+          <li><strong>Sosha</strong> – Cafe known for their croissants</li>
+          <li><strong>The Urb</strong> – Best chicken spot in Addis Ababa</li>
+          <li><strong>Addey Pizza</strong> – Best pizza around Kazanchis</li>
+          <li><strong>Bacio Creamery</strong> – Best ice cream spot in Addis Ababa</li>
+        </ul>
+
+        <p>Preferred Cuisine:</p>
+        <input type="checkbox" name="cuisine" value="Asian"> Asian<br>
+        <input type="checkbox" name="cuisine" value="Cafe"> Café<br>
+        <input type="checkbox" name="cuisine" value="Chicken"> Chicken<br>
+        <input type="checkbox" name="cuisine" value="Pizza "> Pizza<br>
+        <input type="checkbox" name="cuisine" value="ice cream "> ice cream<br>
+
+        <p>How soon do you want the review?</p>
+        <select name="urgency">
+          <option value="soon">As soon as possible</option>
+          <option value="week">Within a week</option>
+          <option value="month">Within a month</option>
+        </select>
+
+        <p></p>
+        <input type="submit" value="Submit Request">
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Sheger Gebeta</p>
+    </footer>
+
+  </body>
+</html>
